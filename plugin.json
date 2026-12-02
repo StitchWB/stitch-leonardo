@@ -86,6 +86,7 @@
       {
         "name": "leonardo_session_import",
         "readonly": false,
+        "riskCategories": ["secret_access", "plugin_data_mutation"],
         "timeoutSeconds": 120
       },
       {
@@ -100,6 +101,7 @@
       {
         "name": "leonardo_generate",
         "readonly": false,
+        "riskCategories": ["network_egress", "plugin_data_mutation"],
         "timeoutSeconds": 300
       },
       {
@@ -108,7 +110,8 @@
       },
       {
         "name": "leonardo_session_remove",
-        "readonly": false
+        "readonly": false,
+        "riskCategories": ["plugin_data_mutation"]
       }
     ],
     "ui": {
